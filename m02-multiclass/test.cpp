@@ -22,7 +22,7 @@ void testStore() {
 }
 
 int main() {
-  // testStoreItem();
+  testStoreItem();
   testStore();
   return 0;
 }
